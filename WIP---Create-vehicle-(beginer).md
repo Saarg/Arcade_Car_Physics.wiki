@@ -17,8 +17,8 @@ Finally you need to set handbrake to false either before or after you press star
 <img align=left src="https://tof.cx/images/2018/11/24/db6b4a77b736b575dea4e929426a3f64.png"/>
 Once you've got the prefab in your scene you should change the meshes to your own (better) ones. There are 3 places you'll want to edit for that:<br/>
 <ul>
-<li>Body: All the car's body meshes are in the gameobject Body, they **should not have** a rigidbody and at least one of them should have a collider covering approximately the body. Don't forget to move the exhaust smoke and boost particles where they fir on your mesh.</li>
-<li>Wheels: All the wheels (usually 4) have their meshes as a child **without** rigidbody or collider. **If you end up changing the gameobject** and not just the mesh you should update the wheel's Trail Emitter's parent and Suspension's Wheel Model accordingly</li>
+<li>Body: All the car's body meshes are in the gameobject Body, they should not have a rigidbody and at least one of them should have a collider covering approximately the body. Don't forget to move the exhaust smoke and boost particles where they fir on your mesh.</li>
+<li>Wheels: All the wheels (usually 4) have their meshes as a child without rigidbody or collider. If you end up changing the gameobject and not just the mesh you should update the wheel's Trail Emitter's parent and Suspension's Wheel Model accordingly</li>
 <li>Center of mass: The CenterOfMass gameobject is only a transform but it impacts the car's behavior in great ways. Since you've probably had to move the wheels around you'll need to adjust it too, try to keep it around the center of all wheels.</li>
 </ul>
 Your models should all respect the Z axis as forward and center at (0, 0, 0). This is VERY important for the wheels.

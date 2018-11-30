@@ -19,6 +19,11 @@ Vehicle
 ```
 The number of wheel may vary depending of what you want but you'll at least need two...
 
+## Wheels
+Now you need to add WheelColliders to the wheels and have the wheel models as children of their colliders, make sure they are in (0,0,0)! For now we'll leave the WheelColliders default values, they work great for a start and we'll adjust them once we can test ride the vehicle.
+
+Add the suspension.cs script to the wheels and set their wheel models, with this the models will follow the suspensions movement. If you notice that the rotation of the wheels are wrong you can use the `local rot offset` variable to adjust this.
+
 ## WheelVehicle script
 You can now add the WheelVehicle script to your vehicle, this should automatically add a Rigidbody.
 
@@ -31,9 +36,6 @@ That's because we haven't set the center of mass for our vehicle, for that take 
 and set it into the center of mass variable of your wheelvehicle script. You should try to move the `CenterOfMass` around but a good start is between the center of the wheels and the chassis (note that moving it in playmode won't work, you need to do it in editor).
 
 Congratulations you have a vehicle! We'll go into more customization and details later.
-
-## Suspension and trails
-
 
 ## Customization
 Motor torque: The motor torque curve represents the torque produces by your engine depending on the car speed. The Y axis is the torque in newton per meter and the X axis the speed in km/h, sorry imperial people but we're using metric here. 

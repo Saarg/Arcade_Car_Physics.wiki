@@ -12,8 +12,6 @@ Before you start modifying it we should make sure everything works, for that sta
 - `xxxx Input` strings should match input names in Unity
 - `Turn Input` should go from (-1, -1) to (1, 1)
 
-Finally you need to set handbrake to false either before or after you press start, the car should now be moving.
-
 ## Adjust models
 <img align=left src="https://tof.cx/images/2018/11/24/db6b4a77b736b575dea4e929426a3f64.png"/>
 Once you've got the prefab in your scene you should change the meshes to your own (better) ones. There are 3 places you'll want to edit for that:<br/>

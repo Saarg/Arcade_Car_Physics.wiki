@@ -8,6 +8,7 @@ This page describes the easy way to create a new vehicle for your game.<br/>
 The easy way to create a vehicle is to import one of the prefabs on your scene, try to use the one that match the gameplay you're looking for. 
 Before you start modifying it we should make sure everything works, for that start by checking all the Inputs variables in the WheelVehicle script are set:
 - `Is Player` should be set to true otherwise all inputs all ignored
+- `Handbrake` must be false or the car won't move
 - `xxxx Input` strings should match input names in Unity
 - `Turn Input` should go from (-1, -1) to (1, 1)
 

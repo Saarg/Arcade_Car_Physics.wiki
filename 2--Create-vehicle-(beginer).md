@@ -25,7 +25,7 @@ Your models should all respect the Z axis as forward and center at (0, 0, 0). Th
 <p>
 
 ## Values you can easily adjust
-<img align=right src="https://tof.cx/images/2018/12/22/43599b8230f3be13fd565679c8e60c2b.png"/>
+<img align=right width="30%" src="https://tof.cx/images/2018/12/22/43599b8230f3be13fd565679c8e60c2b.png"/>
 Motor torque: The motor torque curve represents the torque produces by your engine depending on the car speed. The Y axis is the torque in newton per meter and the X axis the speed in km/h, sorry imperial people but we're using metric here. 
 The classic curve should start at (0, X) go up a bit (s1, X+n) then down to below zero (s2, -B).
 The higher X is the stronger your car starts, the bigger n means you'll accelerate more around s1 speed and s2 will be a bit above your top speed. -B is a negative value to prevent the car going above it's top speed for too long, it's a sort of engine breaking.

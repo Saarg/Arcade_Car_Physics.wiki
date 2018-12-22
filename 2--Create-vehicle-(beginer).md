@@ -14,6 +14,7 @@ Before you start modifying it we should make sure everything works, for that sta
 
 ## Adjust models
 <img align=left src="https://tof.cx/images/2018/11/24/db6b4a77b736b575dea4e929426a3f64.png"/>
+<p>
 Once you've got the prefab in your scene you should change the meshes to your own (better) ones. There are 3 places you'll want to edit for that:<br/>
 <ul>
 <li>Body: All the car's body meshes are in the gameobject Body, they should not have a rigidbody and at least one of them should have a collider covering approximately the body. Don't forget to move the exhaust smoke and boost particles where they fir on your mesh.</li>
@@ -21,8 +22,10 @@ Once you've got the prefab in your scene you should change the meshes to your ow
 <li>Center of mass: The CenterOfMass gameobject is only a transform but it impacts the car's behavior in great ways. Since you've probably had to move the wheels around you'll need to adjust it too, try to keep it around the center of all wheels.</li>
 </ul>
 Your models should all respect the Z axis as forward and center at (0, 0, 0). This is VERY important for the wheels.
+<p>
 
 ## Values you can easily adjust
+<img align=right src="https://tof.cx/images/2018/12/22/43599b8230f3be13fd565679c8e60c2b.png"/>
 Motor torque: The motor torque curve represents the torque produces by your engine depending on the car speed. The Y axis is the torque in newton per meter and the X axis the speed in km/h, sorry imperial people but we're using metric here. 
 The classic curve should start at (0, X) go up a bit (s1, X+n) then down to below zero (s2, -B).
 The higher X is the stronger your car starts, the bigger n means you'll accelerate more around s1 speed and s2 will be a bit above your top speed. -B is a negative value to prevent the car going above it's top speed for too long, it's a sort of engine breaking.
@@ -36,3 +39,6 @@ Steer speed: The steer speed influences the rate at which you turn the wheel. A 
 Downforce: This is the force applied to keep the car down depending on your speed. Basically depends on your center of mass and gameplay. If you notice your car tends to flip in corners you can try to increase this value 
 
 Boost: The boost is defined by it's maximum value, regen and force. It's a force pushing your car so adjust it depending on the mass of your vehicle.
+
+## Video tutorial
+Soon

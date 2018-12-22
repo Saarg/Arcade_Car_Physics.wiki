@@ -35,3 +35,8 @@ In this package you'll find one demo scene with 4 exemple prefabs with low poly 
 │   ├── LICENCE
 │   ├── README
 ```
+
+## Demo
+[![Demo video hosted on youtube](https://img.youtube.com/vi/_Lgka1K-kTU/0.jpg)](https://youtu.be/_Lgka1K-kTU)
+
+[Playable demo](https://github.com/Saarg/Arcade_Car_Physics/releases)

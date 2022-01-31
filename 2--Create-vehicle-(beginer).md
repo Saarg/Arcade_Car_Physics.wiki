@@ -26,19 +26,16 @@ Your models should all respect the Z axis as forward and center at (0, 0, 0). Th
 
 ## Values you can easily adjust
 <img align=right width="30%" src="https://tof.cx/images/2018/12/22/43599b8230f3be13fd565679c8e60c2b.png"/>
-Motor torque: The motor torque curve represents the torque produces by your engine depending on the car speed. The Y axis is the torque in newton per meter and the X axis the speed in km/h, sorry imperial people but we're using metric here. 
+**Motor torque:** The motor torque curve represents the torque produces by your engine depending on the car speed. The Y axis is the torque in newton per meter and the X axis the speed in km/h, sorry imperial people but we're using metric here. 
 The classic curve should start at (0, X) go up a bit (s1, X+n) then down to below zero (s2, -B).
 The higher X is the stronger your car starts, the bigger n means you'll accelerate more around s1 speed and s2 will be a bit above your top speed. -B is a negative value to prevent the car going above it's top speed for too long, it's a sort of engine breaking.
 
-Brake force: The brake force is a value in newton per meter. It's simple the torque we can apply against the movement, having a big value on soft suspensions is fun because the back of the car lifts itself. play around with it.
+**Brake force:** The brake force is a value in newton per meter. It's simple the torque we can apply against the movement, having a big value on soft suspensions is fun because the back of the car lifts itself. play around with it.
 
-Steer angle: The steer angle is the maximum angle your car can turn. A race war won't need a big value while a drift car should have a bigger value here.
+**Steer angle:** The steer angle is the maximum angle your car can turn. A race war won't need a big value while a drift car should have a bigger value here.
 
 Steer speed: The steer speed influences the rate at which you turn the wheel. A high value will result in a car that's easily lost at high speed while a lower speed will give little more precision on keyboards. This really depends on the gameplay you're aiming for
 
-Downforce: This is the force applied to keep the car down depending on your speed. Basically depends on your center of mass and gameplay. If you notice your car tends to flip in corners you can try to increase this value 
+**Downforce:** This is the force applied to keep the car down depending on your speed. Basically depends on your center of mass and gameplay. If you notice your car tends to flip in corners you can try to increase this value 
 
-Boost: The boost is defined by it's maximum value, regen and force. It's a force pushing your car so adjust it depending on the mass of your vehicle.
-
-## Video tutorial
-Soon
+**Boost:** The boost is defined by it's maximum value, regen and force. It's a force pushing your car so adjust it depending on the mass of your vehicle.

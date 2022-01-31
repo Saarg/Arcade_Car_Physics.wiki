@@ -35,7 +35,7 @@ The higher X is the stronger your car starts, the bigger n means you'll accelera
 
 * **Steer angle:** The steer angle is the maximum angle your car can turn. A race war won't need a big value while a drift car should have a bigger value here.
 
-Steer speed: The steer speed influences the rate at which you turn the wheel. A high value will result in a car that's easily lost at high speed while a lower speed will give little more precision on keyboards. This really depends on the gameplay you're aiming for
+* **Steer speed:** The steer speed influences the rate at which you turn the wheel. A high value will result in a car that's easily lost at high speed while a lower speed will give little more precision on keyboards. This really depends on the gameplay you're aiming for
 
 * **Downforce:** This is the force applied to keep the car down depending on your speed. Basically depends on your center of mass and gameplay. If you notice your car tends to flip in corners you can try to increase this value 
 

@@ -1,5 +1,3 @@
-WARNING: this page is about tanks that are coming in v1.2 and are currently worked on in the develop branch.
-
 For tanks you can basically build a car with two rows of wheels and set all wheels to drive. Add smaller wheels on the front and the back that don't touch the ground on flat surfaces. These wheels are probably better with no models as they'll probably need to be in unrealistic places in order to really help going over obstacles.
 A good way to turn is to set all wheels in the middle and front to the turn wheels list and set cancel steering to true on the suspension script.
 

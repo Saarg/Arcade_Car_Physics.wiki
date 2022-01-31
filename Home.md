@@ -6,8 +6,8 @@ In this package you'll find one demo scene with 4 exemple prefabs with low poly 
 ## Package
 ```
 ── Arcade_Car_Physics
-│   ├── ACP_Demo
-│   │   ├── Demo scene lightmaps
+│   ├── DemoScene
+│   │   ├── Demo scene files
 │   ├── Models
 │   │   ├── Vehicles models
 │   │   ├── Vehicles materials
@@ -29,8 +29,8 @@ In this package you'll find one demo scene with 4 exemple prefabs with low poly 
 │   │   ├── Explosion
 │   │   ├── Flash
 │   │   ├── White puffs
-│   ├── ACP_Demo.unity
-│   ├── CarXX.png
+│   ├── DemoScene.unity
+│   ├── DemoInputs.unity
 │   ├── CarBody.physicMaterial
 │   ├── LICENCE
 │   ├── README
